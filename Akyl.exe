@@ -2077,7 +2077,7 @@ local function setupHeadDisplay(char)
 		TextColor3 = Color3.fromRGB(70, 255, 105),
 		Font = Enum.Font.GothamBold,
 		TextSize = 12,
-		Text = "discord.gg/moza",
+		Text = "discord.gg/YeQ9pYdY2",
 		ZIndex = 2,
 	}, headBBG)
 
